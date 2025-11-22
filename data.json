@@ -1,0 +1,705 @@
+[
+    {
+      "nome": "JavaScript",
+      "descricao": "O JS é a linguagem da Web",
+      "data_criacao": "1995",
+      "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript",
+      "logo": "devicon-javascript-plain",
+      "tags": [
+        "linguagem de programação",
+        "frontend",
+        "backend",
+        "web"
+      ]
+    },
+    {
+      "nome": "Python",
+      "descricao": "O Python é uma linguagem para ciências de dados e IA",
+      "data_criacao": "1991",
+      "link": "https://docs.python.org/pt-br/3.14/",
+      "logo": "devicon-python-plain",
+      "tags": [
+        "backend",
+        "banco de dados",
+        "consulta de dados"
+      ]
+    },
+    {
+      "nome": "Java",
+      "descricao": "Linguagem de programação orientada a objetos, popular para aplicações empresariais.",
+      "data_criacao": "1995",
+      "link": "https://www.java.com/pt-BR/",
+      "logo": "devicon-java-plain",
+      "tags": [
+        "linguagem de programação",
+        "backend",
+        "orientada a objetos",
+        "plataforma"
+      ]
+    },
+    {
+      "nome": "PHP",
+      "descricao": "Linguagem de script do lado do servidor amplamente utilizada para desenvolvimento web.",
+      "data_criacao": "1995",
+      "link": "https://www.php.net/",
+      "logo": "devicon-php-plain",
+      "tags": [
+        "linguagem de programação",
+        "backend",
+        "web",
+        "script"
+      ]
+    },
+    {
+      "nome": "TypeScript",
+      "descricao": "Um superset tipado do JavaScript que compila para JavaScript puro, adicionando recursos como tipagem estática opcional.",
+      "data_criacao": "2012",
+      "link": "https://www.typescriptlang.org/",
+      "logo": "devicon-typescript-plain",
+      "tags": [
+        "linguagem de programação",
+        "frontend",
+        "tipagem estática",
+        "compilador"
+      ]
+    },
+    {
+      "nome": "Go (Golang)",
+      "descricao": "Linguagem de programação compilada e estaticamente tipada, projetada para eficiência e concorrência em sistemas de grande escala.",
+      "data_criacao": "2009",
+      "link": "https://go.dev/",
+      "logo": "devicon-go-original-wordmark",
+      "tags": [
+        "linguagem de programação",
+        "backend",
+        "concorrência",
+        "sistemas"
+      ]
+    },
+    {
+      "nome": "Rust",
+      "descricao": "Linguagem de programação focada em segurança (especialmente memória), performance e paralelismo.",
+      "data_criacao": "2010",
+      "link": "https://www.rust-lang.org/",
+      "logo": "devicon-rust-plain",
+      "tags": [
+        "linguagem de programação",
+        "performance",
+        "sistemas",
+        "segurança de memória"
+      ]
+    },
+    {
+      "nome": "Kotlin",
+      "descricao": "Linguagem de programação moderna, concisa e pragmática, que é totalmente interoperável com Java (JVM) e popular no desenvolvimento Android.",
+      "data_criacao": "2011",
+      "link": "https://kotlinlang.org/",
+      "logo": "devicon-kotlin-plain",
+      "tags": [
+        "linguagem de programação",
+        "mobile",
+        "backend",
+        "jvm"
+      ]
+    },
+    {
+      "nome": "React",
+      "descricao": "Biblioteca JavaScript declarativa para a construção de interfaces de usuário (UI), mantida pelo Facebook (Meta).",
+      "data_criacao": "2013",
+      "link": "https://reactjs.org/",
+      "logo": "devicon-react-original",
+      "tags": [
+        "frontend",
+        "biblioteca",
+        "desenvolvimento web",
+        "ui"
+      ]
+    },
+    {
+      "nome": "Vue.js",
+      "descricao": "Framework progressivo para a construção de interfaces de usuário, conhecido por sua curva de aprendizado suave e excelente documentação.",
+      "data_criacao": "2014",
+      "link": "https://vuejs.org/",
+      "logo": "devicon-vuejs-plain",
+      "tags": [
+        "framework",
+        "frontend",
+        "desenvolvimento web",
+        "spa"
+      ]
+    },
+    {
+      "nome": "Angular",
+      "descricao": "Plataforma de desenvolvimento completa (framework) mantida pelo Google, ideal para aplicações web e móveis complexas e de grande escala.",
+      "data_criacao": "2016",
+      "link": "https://angular.io/",
+      "logo": "devicon-angularjs-plain",
+      "tags": [
+        "framework",
+        "frontend",
+        "typescript",
+        "spa",
+        "google"
+      ]
+    },
+    {
+      "nome": "Node.js",
+      "descricao": "Ambiente de execução JavaScript assíncrono e orientado a eventos, permitindo o desenvolvimento de aplicações backend escaláveis.",
+      "data_criacao": "2009",
+      "link": "https://nodejs.org/",
+      "logo": "devicon-nodejs-plain",
+      "tags": [
+        "runtime",
+        "backend",
+        "servidor",
+        "javascript"
+      ]
+    },
+    {
+      "nome": "Django",
+      "descricao": "Framework web de alto nível, limpo e pragmático, que encoraja o desenvolvimento rápido e design limpo (utiliza a linguagem Python).",
+      "data_criacao": "2005",
+      "link": "https://www.djangoproject.com/",
+      "logo": "devicon-django-plain",
+      "tags": [
+        "framework",
+        "backend",
+        "fullstack",
+        "web"
+      ]
+    },
+    {
+      "nome": "Spring Boot",
+      "descricao": "Extensão do framework Spring que simplifica a criação de aplicações stand-alone, prontas para produção, e baseadas em Java.",
+      "data_criacao": "2014",
+      "link": "https://spring.io/projects/spring-boot",
+      "logo": "devicon-spring-plain",
+      "tags": [
+        "framework",
+        "backend",
+        "microserviços",
+        "java"
+      ]
+    },
+    {
+      "nome": "Docker",
+      "descricao": "Plataforma líder para desenvolver, enviar e executar aplicações dentro de containers, isolando-as do ambiente hospedeiro.",
+      "data_criacao": "2013",
+      "link": "https://www.docker.com/",
+      "logo": "devicon-docker-plain",
+      "tags": [
+        "containerização",
+        "devops",
+        "ferramenta",
+        "virtualização"
+      ]
+    },
+    {
+      "nome": "Kubernetes (K8s)",
+      "descricao": "Sistema open-source para automatizar a implantação, escalonamento e gerenciamento de aplicações em containers.",
+      "data_criacao": "2014",
+      "link": "https://kubernetes.io/",
+      "logo": "devicon-kubernetes-plain",
+      "tags": [
+        "orquestração",
+        "devops",
+        "cloud",
+        "containers"
+      ]
+    },
+    {
+      "nome": "Terraform",
+      "descricao": "Ferramenta de Infraestrutura como Código (IaC) que permite provisionar e gerenciar infraestrutura em diversas nuvens usando código declarativo.",
+      "data_criacao": "2014",
+      "link": "https://www.terraform.io/",
+      "logo": "devicon-terraform-plain",
+      "tags": [
+        "iac",
+        "devops",
+        "cloud",
+        "ferramenta"
+      ]
+    },
+    {
+      "nome": "MongoDB",
+      "descricao": "Banco de dados NoSQL orientado a documentos, conhecido por sua flexibilidade e escalabilidade horizontal.",
+      "data_criacao": "2009",
+      "link": "https://www.mongodb.com/",
+      "logo": "devicon-mongodb-plain",
+      "tags": [
+        "banco de dados",
+        "nosql",
+        "documentos",
+        "escalabilidade"
+      ]
+    },
+    {
+      "nome": "PostgreSQL",
+      "descricao": "Poderoso sistema de banco de dados objeto-relacional open source, conhecido por sua robustez e conformidade com padrões SQL.",
+      "data_criacao": "1996",
+      "link": "https://www.postgresql.org/",
+      "logo": "devicon-postgresql-plain",
+      "tags": [
+        "banco de dados",
+        "sql",
+        "relacional",
+        "open source"
+      ]
+    },
+    {
+      "nome": "Redis",
+      "descricao": "Armazenamento de estrutura de dados em memória (in-memory) de código aberto, usado como cache, banco de dados e message broker.",
+      "data_criacao": "2009",
+      "link": "https://redis.io/",
+      "logo": "devicon-redis-plain",
+      "tags": [
+        "banco de dados",
+        "in-memory",
+        "cache",
+        "nosql"
+      ]
+    },
+    {
+      "nome": "GraphQL",
+      "descricao": "Linguagem de consulta de dados para APIs desenvolvida pelo Facebook (Meta), permitindo que clientes solicitem exatamente os dados necessários.",
+      "data_criacao": "2012",
+      "link": "https://graphql.org/",
+      "logo": "devicon-graphql-plain",
+      "tags": [
+        "api",
+        "protocolo",
+        "backend",
+        "consulta de dados"
+      ]
+    },
+    {
+      "nome": "Apache Kafka",
+      "descricao": "Plataforma distribuída de streaming de eventos de alta performance, usada para construir pipelines de dados e aplicações em tempo real.",
+      "data_criacao": "2011",
+      "link": "https://kafka.apache.org/",
+      "logo": "devicon-apachekafka-original",
+      "tags": [
+        "streaming",
+        "mensageria",
+        "distribuição",
+        "big data"
+      ]
+    },
+    {
+      "nome": "Flutter",
+      "descricao": "UI toolkit do Google para construir belas aplicações compiladas nativamente para mobile, web e desktop a partir de um único código-base.",
+      "data_criacao": "2017",
+      "link": "https://flutter.dev/",
+      "logo": "devicon-flutter-plain",
+      "tags": [
+        "framework",
+        "mobile",
+        "cross-platform",
+        "dart"
+      ]
+    },
+    {
+      "nome": "Swift",
+      "descricao": "Linguagem de programação desenvolvida pela Apple, focada em segurança, performance e modernidade, utilizada primariamente para iOS/macOS.",
+      "data_criacao": "2014",
+      "link": "https://www.swift.org/",
+      "logo": "devicon-swift-plain",
+      "tags": [
+        "linguagem de programação",
+        "mobile",
+        "apple",
+        "ios"
+      ]
+    },
+    {
+      "nome": "Next.js",
+      "descricao": "Framework React para produção que permite renderização do lado do servidor (SSR), geração de sites estáticos (SSG) e gerenciamento de rotas.",
+      "data_criacao": "2016",
+      "link": "https://nextjs.org/",
+      "logo": "devicon-nextjs-original",
+      "tags": [
+        "framework",
+        "fullstack",
+        "react",
+        "ssr",
+        "frontend"
+      ]
+    },
+    {
+      "nome": "Svelte",
+      "descricao": "Framework de interface que compila o código em JavaScript altamente eficiente durante a fase de build, sem a necessidade de um runtime pesado no navegador.",
+      "data_criacao": "2016",
+      "link": "https://svelte.dev/",
+      "logo": "devicon-svelte-plain",
+      "tags": [
+        "framework",
+        "frontend",
+        "compilador",
+        "web"
+      ]
+    },
+    {
+      "nome": "Git",
+      "descricao": "Sistema de controle de versão distribuído, gratuito e open source, fundamental para o rastreamento de mudanças e colaboração em código.",
+      "data_criacao": "2005",
+      "link": "https://git-scm.com/",
+      "logo": "devicon-git-plain",
+      "tags": [
+        "controle de versão",
+        "ferramenta",
+        "colaboração",
+        "scm"
+      ]
+    },
+    {
+      "nome": "C# (C Sharp)",
+      "descricao": "Linguagem de programação moderna, orientada a objetos, desenvolvida pela Microsoft, amplamente utilizada com o ecossistema .NET.",
+      "data_criacao": "2000",
+      "link": "https://docs.microsoft.com/en-us/dotnet/csharp/",
+      "logo": "devicon-csharp-plain",
+      "tags": [
+        "linguagem de programação",
+        "backend",
+        "microsoft",
+        ".net"
+      ]
+    },
+    {
+      "nome": "Tailwind CSS",
+      "descricao": "Framework CSS utilitário focado em performance, que permite construir designs complexos aplicando classes diretamente no HTML.",
+      "data_criacao": "2017",
+      "link": "https://tailwindcss.com/",
+      "logo": "devicon-tailwindcss-plain",
+      "tags": [
+        "css",
+        "framework",
+        "frontend",
+        "estilização"
+      ]
+    },
+    {
+      "nome": "Elixir",
+      "descricao": "Linguagem de programação funcional, dinâmica e concorrente, que roda na Erlang Virtual Machine (BEAM). Focada em aplicações distribuídas e tolerantes a falhas.",
+      "data_criacao": "2011",
+      "link": "https://elixir-lang.org/",
+      "logo": "devicon-elixir-plain",
+      "tags": [
+        "linguagem de programação",
+        "funcional",
+        "concorrência",
+        "backend"
+      ]
+    },
+    {
+      "nome": "Erlang",
+      "descricao": "Linguagem de programação e sistema de tempo de execução, ideal para construir sistemas massivamente concorrentes e de alta disponibilidade, popular em telecomunicações.",
+      "data_criacao": "1986",
+      "link": "https://www.erlang.org/",
+      "logo": "devicon-erlang-plain",
+      "tags": [
+        "linguagem de programação",
+        "concorrência",
+        "sistemas distribuídos",
+        "telecom"
+      ]
+    },
+    {
+      "nome": "Haskell",
+      "descricao": "Linguagem de programação puramente funcional e de propósito geral, conhecida por seu forte sistema de tipos e avaliação lazy.",
+      "data_criacao": "1990",
+      "link": "https://www.haskell.org/",
+      "logo": "devicon-haskell-plain",
+      "tags": [
+        "linguagem de programação",
+        "funcional",
+        "acadêmico",
+        "tipagem estática"
+      ]
+    },
+    {
+      "nome": "Julia",
+      "descricao": "Linguagem de programação de alto nível e alto desempenho, desenvolvida para computação científica, aprendizado de máquina e análise de dados.",
+      "data_criacao": "2012",
+      "link": "https://julialang.org/",
+      "logo": "devicon-julia-plain",
+      "tags": [
+        "linguagem de programação",
+        "computação científica",
+        "data science",
+        "machine learning"
+      ]
+    },
+    {
+      "nome": "Scala",
+      "descricao": "Linguagem que combina recursos de programação orientada a objetos e funcional. Roda na Java Virtual Machine (JVM) e é usada em big data (como com Apache Spark).",
+      "data_criacao": "2004",
+      "link": "https://www.scala-lang.org/",
+      "logo": "devicon-scala-plain",
+      "tags": [
+        "linguagem de programação",
+        "JVM",
+        "funcional",
+        "big data"
+      ]
+    },
+    {
+      "nome": "Laravel",
+      "descricao": "Framework de aplicação web com sintaxe expressiva e elegante, focado em desenvolvimento rápido e produtivo de backends.",
+      "data_criacao": "2011",
+      "link": "https://laravel.com/",
+      "logo": "devicon-laravel-plain",
+      "tags": [
+        "framework",
+        "backend",
+        "desenvolvimento web",
+        "full-stack"
+      ]
+    },
+    {
+      "nome": "ASP.NET Core",
+      "descricao": "Framework web de código aberto e multiplataforma desenvolvido pela Microsoft para a criação de aplicativos web modernos, APIs e microsserviços.",
+      "data_criacao": "2016",
+      "link": "https://dotnet.microsoft.com/apps/aspnet",
+      "logo": "devicon-dot-net-plain",
+      "tags": [
+        "framework",
+        "backend",
+        "microsoft",
+        "microsserviços"
+      ]
+    },
+    {
+      "nome": "Quarkus",
+      "descricao": "Framework Java nativo de containers, projetado para otimizar o tempo de inicialização e uso de memória, ideal para ambientes de microsserviços e serverless.",
+      "data_criacao": "2019",
+      "link": "https://quarkus.io/",
+      "logo": "devicon-quarkus-plain",
+      "tags": [
+        "framework",
+        "JVM",
+        "microsserviços",
+        "serverless"
+      ]
+    },
+    {
+      "nome": "Phoenix",
+      "descricao": "Framework web que utiliza a linguagem Elixir. Conhecido por sua alta performance e concorrência, tirando proveito da arquitetura Erlang.",
+      "data_criacao": "2014",
+      "link": "https://www.phoenixframework.org/",
+      "logo": "devicon-phoenix-plain",
+      "tags": [
+        "framework web",
+        "backend",
+        "elixir",
+        "alta performance"
+      ]
+    },
+    {
+      "nome": "Strapi",
+      "descricao": "Headless CMS (Sistema de Gerenciamento de Conteúdo sem interface de usuário acoplada) de código aberto, usado para construir APIs personalizáveis rapidamente.",
+      "data_criacao": "2015",
+      "link": "https://strapi.io/",
+      "logo": "devicon-strapi-plain",
+      "tags": [
+        "CMS",
+        "headless",
+        "API",
+        "backend"
+      ]
+    },
+    {
+      "nome": "MariaDB",
+      "descricao": "Banco de dados relacional de código aberto, um fork popular do MySQL, que garante a compatibilidade e a liberdade de software.",
+      "data_criacao": "2009",
+      "link": "https://mariadb.org/",
+      "logo": "devicon-mariadb-plain",
+      "tags": [
+        "banco de dados",
+        "SQL",
+        "relacional",
+        "open source"
+      ]
+    },
+    {
+      "nome": "Cassandra",
+      "descricao": "Banco de dados NoSQL distribuído e altamente escalável, projetado para lidar com grandes volumes de dados em vários servidores sem ponto único de falha.",
+      "data_criacao": "2008",
+      "link": "http://cassandra.apache.org/",
+      "logo": "devicon-cassandra-plain",
+      "tags": [
+        "banco de dados",
+        "NoSQL",
+        "distribuído",
+        "escalabilidade"
+      ]
+    },
+    {
+      "nome": "CockroachDB",
+      "descricao": "Banco de dados distribuído, tolerante a falhas, com escalabilidade horizontal, que oferece consistência transacional e sintaxe SQL.",
+      "data_criacao": "2015",
+      "link": "https://www.cockroachlabs.com/",
+      "logo": "devicon-cockroachdb-plain",
+      "tags": [
+        "banco de dados",
+        "NewSQL",
+        "cloud native",
+        "tolerância a falhas"
+      ]
+    },
+    {
+      "nome": "Realm",
+      "descricao": "Plataforma de dados móvel orientada a objetos que substitui SQLite e Core Data, permitindo sincronização em tempo real e offline.",
+      "data_criacao": "2014",
+      "link": "https://www.mongodb.com/products/realm",
+      "logo": "devicon-mongodb-plain",
+      "tags": [
+        "banco de dados",
+        "mobile",
+        "sincronização",
+        "offline first"
+      ]
+    },
+    {
+      "nome": "Vault",
+      "descricao": "Ferramenta da HashiCorp para gerenciar segredos digitais (tokens, senhas, certificados) e proteger dados confidenciais de forma centralizada.",
+      "data_criacao": "2016",
+      "link": "https://www.hashicorp.com/products/vault",
+      "logo": "devicon-google-plain",
+      "tags": [
+        "segurança",
+        "DevOps",
+        "gerenciamento de segredos",
+        "infraestrutura"
+      ]
+    },
+    {
+      "nome": "Consul",
+      "descricao": "Ferramenta da HashiCorp que fornece service mesh, service discovery, verificação de integridade e armazenamento de configuração para ambientes distribuídos.",
+      "data_criacao": "2014",
+      "link": "https://www.hashicorp.com/products/consul",
+      "logo": "devicon-google-plain",
+      "tags": [
+        "service mesh",
+        "DevOps",
+        "infraestrutura",
+        "service discovery"
+      ]
+    },
+    {
+      "nome": "Istio",
+      "descricao": "Service mesh open source que oferece funcionalidades de conectividade, segurança, controle e observabilidade para microsserviços.",
+      "data_criacao": "2017",
+      "link": "https://istio.io/",
+      "logo": "devicon-google-plain",
+      "tags": [
+        "service mesh",
+        "microsserviços",
+        "cloud native",
+        "observabilidade"
+      ]
+    },
+    {
+      "nome": "Argo CD",
+      "descricao": "Ferramenta de Continuous Delivery (CD) baseada no padrão GitOps, que aplica automaticamente o estado desejado de aplicações em ambientes de destino.",
+      "data_criacao": "2018",
+      "link": "https://argo-cd.readthedocs.io/en/stable/",
+      "logo": "devicon-kubernetes-plain",
+      "tags": [
+        "DevOps",
+        "CI/CD",
+        "GitOps",
+        "automação"
+      ]
+    },
+    {
+      "nome": "WebAssembly (Wasm)",
+      "descricao": "Formato de instrução binária de baixo nível para uma máquina virtual baseada em pilha, projetado como um alvo de compilação para linguagens de alto nível na web.",
+      "data_criacao": "2017",
+      "link": "https://webassembly.org/",
+      "logo": "devicon-wasm-original",
+      "tags": [
+        "web",
+        "performance",
+        "baixo nível",
+        "compilação"
+      ]
+    },
+    {
+      "nome": "gRPC",
+      "descricao": "Framework de chamada de procedimento remoto (RPC) de alto desempenho, código aberto, que utiliza HTTP/2 para transporte e Protocol Buffers para serialização.",
+      "data_criacao": "2015",
+      "link": "https://grpc.io/",
+      "logo": "devicon-google-plain",
+      "tags": [
+        "protocolo",
+        "microsserviços",
+        "API",
+        "alta performance"
+      ]
+    },
+    {
+      "nome": "Selenium",
+      "descricao": "Conjunto de ferramentas de software para automação de testes de navegadores web em diferentes plataformas.",
+      "data_criacao": "2004",
+      "link": "https://www.selenium.dev/",
+      "logo": "devicon-selenium-original",
+      "tags": [
+        "automação",
+        "testes",
+        "QA",
+        "navegadores"
+      ]
+    },
+    {
+      "nome": "Metabase",
+      "descricao": "Ferramenta de Business Intelligence (BI) de código aberto que permite visualizar dados e criar dashboards de forma rápida e intuitiva.",
+      "data_criacao": "2014",
+      "link": "https://www.metabase.com/",
+      "logo": "devicon-google-plain",
+      "tags": [
+        "business intelligence",
+        "data visualization",
+        "analytics",
+        "BI"
+      ]
+    },
+    {
+      "nome": "Deno",
+      "descricao": "Runtime seguro e moderno para JavaScript e TypeScript, criado pelo desenvolvedor original do Node.js, com foco em segurança por padrão e módulos ES.",
+      "data_criacao": "2018",
+      "link": "https://deno.com/",
+      "logo": "devicon-denojs-original",
+      "tags": [
+        "runtime",
+        "backend",
+        "web",
+        "segurança"
+      ]
+    },
+    {
+      "nome": "Prometheus",
+      "descricao": "Sistema de monitoramento e alerta de código aberto que coleta métricas de alvos configurados em tempo real através de um modelo de pull HTTP.",
+      "data_criacao": "2012",
+      "link": "https://prometheus.io/",
+      "logo": "devicon-prometheus-original",
+      "tags": [
+        "monitoramento",
+        "observabilidade",
+        "DevOps",
+        "time series"
+      ]
+    },
+    {
+      "nome": "Chakra UI",
+      "descricao": "Biblioteca de componentes simples, modular e acessível para a construção de interfaces de usuário com foco em temas e composição.",
+      "data_criacao": "2019",
+      "link": "https://chakra-ui.com/",
+      "logo": "devicon-react-original",
+      "tags": [
+        "frontend",
+        "biblioteca de componentes",
+        "acessibilidade",
+        "design systems"
+      ]
+    }
+  ]
